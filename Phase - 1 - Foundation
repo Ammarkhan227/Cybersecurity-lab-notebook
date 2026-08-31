@@ -1,2 +1,16 @@
-CEH-V13
+├── README.md                          <-- Progress Tracker & Index
+├── phase-1-foundations/
+│   ├── ceh-v13/                       <-- CEH v13 module notes (Months 1-3)
+│   ├── security-plus/                 <-- Security+ study notes (Months 2-3)
+│   └── tryhackme-pre-sec/             <-- THM Cyber Security 101 / Pre Security
+├── phase-2-siem-and-detection/
+│   ├── tryhackme-soc-l1/              <-- THM SOC Level 1 write-ups
+│   ├── splunk-spl-queries/            <-- SPL cheat sheets & queries
+│   ├── letsdefend-incidents/          <-- Case studies & incident investigations
+│   └── sigma-rules/                   <-- Custom Sigma rules you write
+├── phase-3-cloud-security/
+│   ├── sc-200-notes/                  <-- Microsoft Sentinel / Entra ID notes
+│   └── azure-sentinel-lab/            <-- Log ingestion & KQL detection queries
+└── phase-4-ai-and-soc-context/
+    └── prompt-engineering-incident-reviews.md
 
