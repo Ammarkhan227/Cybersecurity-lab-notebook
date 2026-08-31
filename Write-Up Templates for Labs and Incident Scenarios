@@ -1,0 +1,22 @@
+# Incident Investigation / Lab Write-Up: [Lab Name]
+* **Date:** YYYY-MM-DD
+* **Category:** Phishing / Malware / SIEM Analysis
+* **Tools Used:** Splunk, Wireshark, LetsDefend[cite: 1]
+
+### 1. Executive Summary
+Brief 2–3 sentence overview of what occurred during the investigation[cite: 1].
+
+### 2. Detection & Analysis (MITRE ATT&CK Mapping)[cite: 1]
+* **Tactic:** Initial Access (TA0001)[cite: 1]
+* **Technique:** Phishing (T1566)[cite: 1]
+* **Key Observations / IOCs:**
+  * Malicious IP: `192.0.2.1`
+  * SHA256 Hash: `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855`
+
+### 3. Log / Query Findings
+```kql
+// Example KQL or SPL query used during triage
+SecurityEvent
+| where EventID == 4625
+| summarize FailedLogins = count() by TargetUserName, IpAddress
+| where FailedLogins > 10
